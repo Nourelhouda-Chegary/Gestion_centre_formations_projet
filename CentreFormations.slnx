@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CentreFormations.Business/CentreFormations.Business.csproj" />
+    <Project Path="src/CentreFormations.Data/CentreFormations.Data.csproj" />
+    <Project Path="src/CentreFormations.Web/CentreFormations.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CentreFormations.Tests/CentreFormations.Tests.csproj" />
+  </Folder>
+</Solution>
